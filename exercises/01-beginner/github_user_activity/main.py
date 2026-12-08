@@ -1,5 +1,16 @@
 import sys
 
-args = sys.argv[1:]
+def main():
+  # accepting command-line args
+  args = sys.argv
 
-print(args)
+  # checking the args
+  if len(args) != 2:
+    print(f'Usage: python ${args[0]} <username>')
+    return
+
+  print(args)
+
+
+if __name__ == '__main__':
+  main()
